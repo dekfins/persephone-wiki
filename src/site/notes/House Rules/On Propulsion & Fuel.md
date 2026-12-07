@@ -118,7 +118,7 @@ Divide the final travel time by the segment length to determine the number of tr
 rounded up to the next whole segment. A partial final segment still counts as an opportunity for an encounter, roleplay or maintenance. 
 
 ---
-#### 5. Signal Interception and Course Corrections
+#### 5. Course Corrections
 
 During the coasting phase, the crew may detect a signal or other point of interest and choose to alter its trajectory to investigate.
 
