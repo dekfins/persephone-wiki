@@ -78,7 +78,7 @@ Examples:
 - **AM Mk2, Swig:** Consume 2 units of Antimatter and 2 units of Hydrogen.
 
 Travel time in days is calculated as:
-**Travel Days = max(1, Thrust Roll + Travel Modifier) + [[Coast Penalty\|Coast Penalty]]**
+**Travel Days = max(1, Thrust Roll + Travel Modifier) + Coast Penalty**
 The Coast Penalty is zero when the ship has enough fuel to complete its planned burns.
 
 **Fuel Quality**
