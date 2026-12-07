@@ -89,6 +89,7 @@ Fuel may be purchased in different quality grades. Apply the quality bonus to th
 | Standard     | +0                |
 | Refined      | +1                |
 | Premium      | +2                |
+
 Subtract the applicable bonus from the rolled fuel total. Fuel consumption cannot be reduced below one unit per fuel type. Fuel quality does not alter travel time.
 
 ---
@@ -153,6 +154,7 @@ Fuel is purchased by the unit. Prices are multiplied according to the ship's cla
 | Deuterium–Helium-3    | 250*                |
 | Fissionable Particles | Not sold            |
 | Antimatter            | Not sold            |
+
 \* Credit costs are multiplied by 10 for frigate-class hulls, 25 for cruisers, and 100 for capital-class hulls
 
 **Ship Class Fuel Multipliers**
@@ -181,6 +183,7 @@ Fissionable particles and antimatter are not available through ordinary commerci
 | :----------------------------------- | :-------- | :--------------------------------------------------------- | :--------- | :---- | :--- | :------------------------------- | :----- |
 | "Hellspawn" Nuclear Saltwater Rocket | 10k*      | d12                                                        | d4         | 1#    | 2#   | Nuclear Saltwater                | Medium |
 | "Ember" Fission Fragment             | 40k*      | d4 Fissionables (M1) or d4 Fissionables + d6 Hydrogen (M2) | d8         | 1#    | 2#   | Fissionable Particles + Hydrogen | Medium |
+
 \* The Hellspawn Nuclear Saltwater Rocket is prohibited throughout the Solar System. Its exhaust is considered environmentally hazardous and leaves a distinctive, visible trail whenever the engine is fired. Operating an NSWR-equipped ship attracts increased attention from DAVE patrols and inspectors. Nuclear saltwater fuel is restricted to limited suppliers and black-market outlets. Possession and operation can lead to legal consequences.
 
 **Fusion Engines**
@@ -196,6 +199,7 @@ Fissionable particles and antimatter are not available through ordinary commerci
 | :-------------------------------- | :-------- | :------------------------ | :--------- | :---- | :--- | :---------------------------------------------- | :----- |
 | "Firefly" Antimatter Engine Mk1   | 80k*      | d4                        | d6         | 2#    | 2#   | Antimatter (catalyst only) + Deuterium–Helium-3 | Medium |
 | "Paperclip" Antimatter Engine Mk2 | Not sold  | 1 Antimatter + 1 Hydrogen | d4         | 4#    | 4#   | Antimatter + Hydrogen                           | Heavy  |
+
 \* The Firefly uses a nonempty antimatter bottle as a reusable catalyst. It is not consumed during normal operation.
 
 
