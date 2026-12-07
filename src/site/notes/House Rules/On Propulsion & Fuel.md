@@ -26,11 +26,11 @@ Every propulsion system has the following statistics:
 Thrust Dice represent the velocity an engine can reach during the standardized acceleration burns. The acceleration ratings below are descriptive, and are for roleplay flavor or gravity-related mechanics should they come.
 
 | Rating    | Acceleration | Thrust Die |
-| --------- | -----------: | ---------: |
-| Sluggish  |         0.1g |        d10 |
-| Slow      |        0.25g |         d8 |
-| Steady    |         0.5g |         d6 |
-| Scorching |           1g |         d4 |
+| :-------- | :----------- | :--------- |
+| Sluggish  | 0.1g         | d10        |
+| Slow      | 0.25g        | d8         |
+| Steady    | 0.5g         | d6         |
+| Scorching | 1g           | d4         |
 
 ---
 #### 2. Routes and Travel Time
@@ -38,11 +38,11 @@ Thrust Dice represent the velocity an engine can reach during the standardized a
 The Solar System route map uses weighted connections between destinations. To find the distance between two planets, add the weights of each connection along the chosen route. Each unit distance represents one Thrust Die rolled for the journey.
 
 | Connection            | Distance |
-| --------------------- | -------: |
-| Earth-Mars            |        1 |
-| Mars-Asteroid Belt    |        1 |
-| Asteroid Belt-Jupiter |        2 |
-| Jupiter-Saturn        |        2 |
+| :-------------------- | :------- |
+| Earth-Mars            | 1        |
+| Mars-Asteroid Belt    | 1        |
+| Asteroid Belt-Jupiter | 2        |
+| Jupiter-Saturn        | 2        |
 For example, Earth to Saturn has a distance of 6: Earth-Mars (1), Mars-Belt (1), Belt-Jupiter (2), and Jupiter-Saturn (2). 
 
 **Travel Roll**
@@ -62,10 +62,10 @@ The relative positions of the origin and destination affect the journey's trajec
 Before departure, the crew selects a Burn Profile. This determines the duration of the acceleration and deceleration burns, trading fuel consumption against travel time.
 
 | Burn Profile | Travel Modifier | Fuel Dice rolled |
-| :----------: | :-------------: | :--------------: |
-|   **Sip**    |     +2 days     |        1         |
-|   **Swig**   |     0 days      |        2         |
-|   **Chug**   |     −2 days     |        3         |
+| :----------- | :-------------- | :--------------- |
+| **Sip**      | +2 days         | 1                |
+| **Swig**     | 0 days          | 2                |
+| **Chug**     | −2 days         | 3                |
 
 - **Sip:** Shorter burns conserve fuel but leave the ship with a lower cruising velocity, increasing travel time.
 - **Swig:** The standard operating profile, balancing burn duration and fuel consumption.
