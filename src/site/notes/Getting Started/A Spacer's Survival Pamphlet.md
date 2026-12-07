@@ -2,8 +2,8 @@
 {"dg-publish":true,"permalink":"/getting-started/a-spacer-s-survival-pamphlet/","dg-note-properties":{}}
 ---
 
-# SOL, 2526
-*A Spacer's Survival Pamphlet*
+Last revised: July 7, 2524
+### *A Spacer's Survival Pamphlet*
 
 #### Welcome, passer-by.
 Humanity never cracked lightspeed, but we got very good at burning things, killing each other, and flinging ourselves across the void. Earth is a giant Minecraft wheat farm. The planets are factories, fuel depots, and prisons. Weeks ago, a rock from another star showed up. They're calling it Persephone. Everyone’s gone apeshit. You’re here because you need work, money, or a place to disappear.
@@ -30,7 +30,7 @@ Io: **Hephaestus Station**, known locally as the “Big Heff.” Premier geother
 
 Europa: Ice on top. Ocean underneath. **Base Infernus** sits three kilometers below the shell, running on geothermal taps and sheer will. Officially: extremophile research. Unofficially: find alien life. The ice divers don’t talk about the pressure, the cold, or things that go wrong down there. They just cash their checks.
 
-Ganymede: The Las Vegas of the solar system. The Jovian system’s entertainment and broadcast capital. The moon's surface is barren, but orbiting around it is **Cleopatra Station**. A rotating O’Neill cylinder with artificial gravity, questionable activities, and the Hive - a mesh network of relay balloons broadcasting corporate feeds, news, and Milk Skimming telemetry. The sport is simple: dive into Jupiter’s atmosphere, survive the cream, the brown, or the Big Black, and come back up. Mortality is a coin flip. Respect is earned in dive bars. When a Milkman walks in, the room goes quiet. Fresh produce follows.
+Ganymede: The Las Vegas of the solar system. The Jovian system’s entertainment and broadcast capital. The moon's surface is barren, but orbiting around it is **Cleopatra Station**. A rotating O’Neill cylinder with artificial gravity, questionable activities, and the Hive - a mesh network of relay balloons broadcasting corporate feeds, news, and Milk Skimming telemetry. The sport is simple: dive into Jupiter’s atmosphere, survive the cream, the brown, or the Big Black, and come back up. Mortality is a coin flip. Respect is earned in dive bars. When a Milkman walks in, the room goes quiet. And there will be fresh produce.
 
 Callisto: Quiet. Cold. Sparsely populated with automated ice harvesters and derelict survey rigs. Rumor says the current generation Rocket Man operates from Callisto. Or maybe he's dead. Or maybe he never existed. Place your bets at Cleopatra Station.
 
@@ -46,7 +46,7 @@ Iapetus: No one calls it by its real name. They call it "The Prison." On the equ
 > A big rock. Interstellar origins. Captured by the Sun recently. Detected one month ago, currently heading towards its periapsis somewhere around Mars and the Belt. Probably wouldn't come back. In a long time. Everyone's sending probes, ships, and lawyers. Some say it's one of the discoveries of all time. Others say it's a threat. You're still not important enough to get near it. Yet.
 
 **2. FOOD** 
-> Kibble is the universal ration. The poor eat the cheap stuff. Tastes like cardboard. The middle class gets KFC-flavored nostalgia dust. The rich get nutritionally dense "exotic" flavors like beef wellington. Fresh produce is reserved for Milkmen, CEOs, and people who own moons. Might as well be a myth you might taste once before you die. 
+> Kibble is the universal ration. The poor eat the cheap stuff. Tastes like cardboard. The middle class gets KFC-flavored nostalgia slop. The rich get nutritionally dense "exotic" flavors like beef wellington. Fresh produce is reserved for Milkmen, CEOs, and people who own moons. Might as well be a myth you might taste once before you die. 
 
 **3. FUEL** 
 > An engine is nothing without its drink. Argon is cheap and everywhere - scoop it from an atmosphere if you have the balls. Deuterium-Helium-3 costs a fortune and requires corporate contracts. Fission pellets are tracked, regulated, and logged. Antimatter… you don’t buy antimatter. You steal it, and then you spend the rest of your life running from the feds, or die trying.
@@ -63,7 +63,7 @@ Iapetus: No one calls it by its real name. They call it "The Prison." On the equ
 > - **Particle Output Syndicate (POS):** They're the system's only licensed antimatter harvesters. Also they're a piece of shit. They know it.
 
 **6. LASTLY, YOU**
-> You're not special. You're not chosen. You're not the hero of this story. You're a spacer with a ship, a debt, and a death wish. The system will chew you up and shit you out. Your job is to make sure you're the one doing the shitting. Good luck. You'll need it.
+> You're not special or chosen. You're not the hero of this story. You're a spacer with a debt to pay, and a wish to death. The system will chew you up and shit you out. Your job is to make sure you're the one doing the shitting. Good luck. You'll need it.
 
 The galaxy doesn't wait. Try not to die.
 

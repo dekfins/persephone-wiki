@@ -18,7 +18,7 @@ For low-level, constant exposure radiation, players gain Rads, which stack.
 
 | Rads (stacks) | Penalty                                                                                                           |
 | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| 0-3           | No effect. 1-3: roleplay flavor (Geiger clicks, metallic taste)                                                   |
+| 1-3           | Cosmetic only, no effect. (roleplay suggestions: Geiger clicks, metallic taste)                                   |
 | 4-5           | -1 to all Phys checks and saves                                                                                   |
 | 6-7           | -1 to all checks and saving throws                                                                                |
 | 8-9           | -2 to all checks and saves. Vomiting, dizziness ensues                                                            |
@@ -30,15 +30,15 @@ For low-level, constant exposure radiation, players gain Rads, which stack.
 
 - **Spending time in high-rad zones:** Skimming a gas giant's radiation belts, passing through an unshielded fuel blending station, handling unprocessed Persephone fragments. Measured in hours or days: +1 Rad per hour, or per day if mild.
 
-- **Acute exposure events:** A flare, a fuel cell breach, a nearby antimatter detonation. These trigger the vanilla rule: one big save, Con loss on failure. But they might _also_ add Rads. A bad solar flare might deal +3 Rads _and_ force a separate Con-loss save. Vega would warn it as "threat multiplier."
+- **Acute exposure events:** A flare, a fuel cell breach, a nearby antimatter detonation. These trigger the vanilla rule, but they might also add Rads. A bad solar flare might deal +3 Rads _and_ force a separate Con-loss save. Vega would warn it as "threat multiplier."
 
 ---
 #### Healing
 - **Rest in a shielded environment:** Most crew quarters have lead-lined berths. Spending a full day in there doing nothing removes 1 Rad.
 
-- **Anti-rad medication:** A dose removes 2 Rads immediately. If the recipient has already taken a dose within the last week, they risk overdose: make a Physical save or be incapacitated for one day. Cost: ~500 CR per dose. A trained physician (or anyone with Heal skill) can administer the dose safely with a successful Int/Heal check, typically DC 8. On a success, the overdose symptoms are completely negated. On a failure, the medication still takes effect but the overdose save must be made as normal. Each successive dose within the same week increases the DC by +2. [[House Rules/On Incapacitation\|On Incapacitation]]
+- **Anti-rad medication:** A dose removes 2 Rads immediately. If the recipient has already taken a dose within the last week, they risk overdose: make a Physical save or be incapacitated for one day. Cost: ~500 CR per dose. A trained physician (or anyone with Heal skill) can administer the dose safely with a successful Int/Heal check DC 8. On a success, the overdose symptoms are completely negated. On a failure, the medication still takes effect but the overdose save must be made as normal. Each successive dose within the same week increases the DC by +2. [[House Rules/On Incapacitation\|On Incapacitation]]
 
-- **Fresh produce:** Fresh food contains antioxidants and cellular repair compounds that Kibble lacks. A single real apple, shared among the crew, might remove 1 Rad from each person and give a +1 to Phys saves for 24 hours.
+- **Fresh produce:** Fresh food contains antioxidants and cellular repair compounds that Kibble lacks. An actual apple, shared among the crew, might remove 1 Rad from each person and give a +1 to Phys saves for 24 hours.
 
 - **Dialysis/Plasmapheresis:** Hephaestus Station on Io has a geothermal-sourced radiation spa. A week of treatment there purges all Rads and lost Con. Cost: high, or a favor from a Big Heff engineer.
 
