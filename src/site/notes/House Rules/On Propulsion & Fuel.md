@@ -84,11 +84,11 @@ The Coast Penalty is zero when the ship has enough fuel to complete its planned 
 **Fuel Quality**
 Fuel may be purchased in different quality grades. Apply the quality bonus to the total rolled for that fuel type, reducing the fuel consumed:
 
-|Fuel Quality|Consumption Bonus|
-|---|--:|
-|Standard|+0|
-|Refined|+1|
-|Premium|+2|
+| Fuel Quality | Consumption Bonus |
+| :----------- | :---------------- |
+| Standard     | +0                |
+| Refined      | +1                |
+| Premium      | +2                |
 Subtract the applicable bonus from the rolled fuel total. Fuel consumption cannot be reduced below one unit per fuel type. Fuel quality does not alter travel time.
 
 ---
