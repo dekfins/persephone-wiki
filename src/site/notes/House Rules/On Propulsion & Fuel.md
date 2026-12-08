@@ -44,6 +44,7 @@ The Solar System route map uses weighted connections between destinations. To fi
 | Asteroid Belt-Jupiter | 2        |
 | Jupiter-Saturn        | 2        |
 
+
 For example, Earth to Saturn has a distance of 6: Earth-Mars (1), Mars-Belt (1), Belt-Jupiter (2), and Jupiter-Saturn (2). 
 
 **Travel Roll**
@@ -57,6 +58,7 @@ The relative positions of the origin and destination affect the journey's trajec
 | **Favorable**   | Roll the entire Thrust Dice pool twice and keep the lower total.  |
 | **Neutral**     | Roll the Thrust Dice pool once.                                   |
 | **Unfavorable** | Roll the entire Thrust Dice pool twice and keep the higher total. |
+
 ![Pasted image 20261208002056.png](/img/user/Pasted%20image%2020261208002056.png)
 
 **Burn Profiles**
