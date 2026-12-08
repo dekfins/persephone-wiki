@@ -60,7 +60,7 @@ Iapetus: No one calls it by its real name. They call it "The Prison." On the equ
 > An engine is nothing without its drink. Argon is cheap and everywhere - scoop it from an atmosphere if you have the balls. Deuterium-Helium-3 costs a fortune and requires corporate contracts. Fission pellets are tracked, regulated, and logged. Antimatter… you don’t buy antimatter. You steal it, and then you spend the rest of your life running from the feds, or die trying.
 
 **4. TRAVEL** 
-> Torchships are the norm. They accelerate at a tenth of a gee or more and cross the system in days. Hohmann transfers are a historical footnote. If your ship can only manage a few hundred kilometres per second of delta-V and a TWR you’d measure with a calendar, you are slow.
+>Space is big. Like really, really big. You don't just point your ship at a planet and floor it. Well maybe you do. But you still gotta keep an eye out on how hard you're pushing the engine. And your fuel reserves, too. Surely you don't want to be floating through the void for the next few months while your dog food reserves shrivel up. That's a horrible way to die.
 
 **5. FACTIONS**
 > The big cheeses of the system.
