@@ -43,6 +43,7 @@ The Solar System route map uses weighted connections between destinations. To fi
 | Mars-Asteroid Belt    | 1        |
 | Asteroid Belt-Jupiter | 2        |
 | Jupiter-Saturn        | 2        |
+
 For example, Earth to Saturn has a distance of 6: Earth-Mars (1), Mars-Belt (1), Belt-Jupiter (2), and Jupiter-Saturn (2). 
 
 **Travel Roll**
